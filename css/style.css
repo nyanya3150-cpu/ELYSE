@@ -1,0 +1,1872 @@
+/* ==========================
+   ELYSE - Base
+========================== */
+
+:root {
+  --color-black: #111111;
+  --color-white: #ffffff;
+  --color-bg: #f5f5f2;
+  --color-gray: #777777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  color: var(--color-black);
+  background-color: var(--color-bg);
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.header {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: "Noto Serif JP", serif;
+  font-size: 26px;
+  letter-spacing: 0.18em;
+}
+
+.nav ul {
+  display: flex;
+  font-weight: 100;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav a {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  transition: opacity 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.5;
+}
+
+/* ==========================
+   Hero
+========================== */
+
+.hero {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 5% 80px;
+}
+
+.hero-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-family: Arial, sans-serif;
+  font-size: clamp(32px, 4vw, 58px);
+  font-weight: 100;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+}
+
+.hero-text {
+  max-width: 420px;
+  font-size: 14px;
+  font-weight: 100;
+  line-height: 2.7;
+  color: var(--color-gray);
+
+}
+
+.hero-image {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+
+  .header {
+    padding: 24px 6%;
+  }
+
+  .nav ul {
+    gap: 12px;
+  }
+
+  .nav a {
+    font-size: 8px;
+  }
+
+  .hero {
+    padding: 35px 6% 60px;
+  }
+
+  .hero-heading {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+}
+
+
+
+/* ==========================
+   CONCEPT SECTION
+========================== */
+
+.concept {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 55px 4%;
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.concept-inner {
+  position: relative;
+  min-height: 570px;
+}
+
+/* Section Label */
+.concept-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  color: #aaaaaa;
+
+}
+
+
+
+/* Heading */
+.concept-heading {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 400;
+  position: absolute;
+  top: 30px;
+  right: 0;
+  width: 40%;
+  text-align: right;
+}
+
+/* Eyebrow */
+.concept-eyebrow {
+  font-family: "Noto Sans JP", sans-serif;
+  display: block;
+  width: fit-content;
+  margin: 0 20px 12px auto;
+  font-size: 14px;
+  letter-spacing: 0.15em;
+  color: #aaaaaa;
+  text-align: right;
+}
+
+/* Japanese Heading */
+.concept-heading h2 {
+  font-family: "Noto Serif JP", serif;
+  font-weight: 400;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  text-align: right;
+}
+
+
+
+/* Concept Image */
+.concept-image {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 55%;
+  height: 330px;
+  overflow: hidden;
+}
+
+.concept-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Concept Text */
+.concept-content {
+  position: absolute;
+  top: 53%;
+  right: 0;
+  width: 40%;
+  transform: translateY(-20%);
+}
+
+.concept-subtitle {
+  margin-bottom: 22px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: #aaaaaa;
+}
+
+.concept-description {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  line-height: 2.2;
+  letter-spacing: 0.04em;
+}
+
+.concept-credit {
+  margin-top: 55px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #888888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+  .concept {
+    width: 100%;
+    padding: 45px 7%;
+  }
+
+  .concept-inner {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .concept-label,
+  .concept-heading,
+  .concept-image,
+  .concept-content {
+    position: static;
+    width: 100%;
+    transform: none;
+  }
+
+  .concept-heading {
+    margin-top: 35px;
+    margin-bottom: 35px;
+  }
+
+  .concept-heading h2 {
+    font-size: 23px;
+  }
+
+  .concept-image {
+    height: 250px;
+  }
+
+  .concept-content {
+    margin-top: 30px;
+  }
+
+  .concept-credit {
+    margin-top: 30px;
+  }
+}
+
+
+
+/* ==========================
+   SELECTED RESIDENCES
+========================== */
+
+.residences {
+  width: 100%;
+  background-color: #F5F5F2;
+  padding: 110px 0 120px;
+}
+
+.residences-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.residences-heading {
+  position: relative;
+  margin-bottom: 65px;
+}
+
+.section-label {
+  font-size: 13px;
+  letter-spacing: 0.15em;
+  color: #777777;
+  margin-bottom: 20px;
+}
+
+.residences-heading h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.5;
+  letter-spacing: 0.06em;
+}
+
+.residences-description {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #555555;
+}
+
+.residences-more {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  transition: opacity 0.3s;
+}
+
+.residences-more span {
+  margin-left: 8px;
+}
+
+.residences-more:hover {
+  opacity: 0.5;
+}
+
+
+/* Residence Layout */
+
+.residences-list {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 4%;
+  align-items: start;
+}
+
+.residence-item {
+  min-width: 0;
+}
+
+.residence-item-small {
+  margin-top: 95px;
+}
+
+
+/* Residence Images */
+
+.residence-image {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.residence-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.15 / 1;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.residence-image:hover img {
+  transform: scale(1.04);
+}
+
+
+/* Image Caption */
+
+.residence-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+  font-size: 11px;
+  color: #666666;
+}
+
+.residence-caption p {
+  line-height: 1.5;
+}
+
+
+/* Residence Title */
+
+.residence-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.residence-title h3 {
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.residence-title a {
+  font-size: 21px;
+  transition: transform 0.3s;
+}
+
+.residence-title a:hover {
+  transform: translate(4px, -4px);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .residences {
+    padding: 75px 0;
+  }
+
+  .residences-inner {
+    width: 88%;
+  }
+
+  .residences-heading {
+    margin-bottom: 35px;
+  }
+
+  .residences-heading h2 {
+    font-size: 25px;
+  }
+
+  .residences-more {
+    position: static;
+    display: block;
+    text-align: right;
+    margin-top: 20px;
+  }
+
+  .residences-list {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .residence-item-small {
+    margin-top: 0;
+  }
+
+  .residence-title h3 {
+    font-size: 18px;
+  }
+
+}
+
+
+/* ==========================
+   DESIGN SECTION
+========================== */
+
+.design {
+  width: 100%;
+  background-color: #F0EFE8;
+  padding: 80px 0;
+}
+
+.design-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 7%;
+  align-items: center;
+}
+
+/* Left Content */
+
+.design-content {
+  width: 100%;
+}
+
+.design-content .section-label {
+  margin-bottom: 25px;
+}
+
+.design-content h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 30px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.06em;
+}
+
+.design-description {
+  margin-top: 20px;
+  font-size: 12px;
+  line-height: 2.2;
+  color: #555555;
+}
+
+
+/* Design List */
+
+.design-list {
+  margin-top: 30px;
+  list-style: none;
+  border-top: 1px solid #D8D6CE;
+}
+
+.design-list li {
+  display: grid;
+  grid-template-columns: 25px 1fr 20px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #E2E0D9;
+  font-size: 14px;
+  line-height: 1.8;
+  transition: opacity 0.3s;
+}
+
+.design-number {
+  font-size: 9px;
+  color: #888888;
+}
+
+
+
+/* Right Image */
+
+.design-image {
+  width: 100%;
+  overflow: hidden;
+}
+
+.design-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.25 / 1;
+  object-fit: cover;
+}
+
+
+/* =====================================
+   DESIGN SECTION — MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .design {
+    padding: 64px 0;
+  }
+
+  .design-inner {
+    width: 90%;
+    grid-template-columns: 1fr;
+    gap: 36px;
+    align-items: start;
+  }
+
+  .design-content .section-label {
+    margin-bottom: 16px;
+  }
+
+  .design-content h2 {
+    font-size: clamp(18px, 5vw, 22px);
+    line-height: 1.65;
+    letter-spacing: 0.02em;
+  }
+
+  .design-description {
+    margin-top: 16px;
+    font-size: 13px;
+    line-height: 2.0;
+  }
+
+  .design-list {
+    margin-top: 24px;
+  }
+
+  .design-list li {
+    grid-template-columns: 24px 1fr 18px;
+    padding: 13px 0;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .design-image img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+
+/* ==========================
+   PHILOSOPHY SECTION
+========================== */
+
+.philosophy {
+  width: 100%;
+  background-color: #111111;
+  color: #FFFFFF;
+
+  padding: 75px 20px 85px;
+  text-align: center;
+}
+
+.philosophy-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.philosophy .section-label {
+  color: #999999;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+  margin-bottom: 25px;
+}
+
+.philosophy h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.8;
+  letter-spacing: 0.08em;
+}
+
+.philosophy-description {
+  margin-top: 18px;
+  font-size: 10px;
+  color: #BBBBBB;
+  line-height: 2;
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+  .design {
+    padding: 60px 0;
+  }
+
+  .design-inner {
+    width: 86%;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .design-content h2 {
+    font-size: 26px;
+  }
+
+  .design-image img {
+    aspect-ratio: 1.15 / 1;
+  }
+
+  .philosophy {
+    padding: 65px 20px;
+  }
+
+  .philosophy h2 {
+    font-size: 23px;
+  }
+
+}
+
+
+/* ==========================
+   NEXT CHAPTER
+========================== */
+
+.next-chapter {
+  width: 100%;
+  background-color: #222222;
+  padding: 65px 0;
+  color: #ffffff;
+}
+
+.next-chapter-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40%;
+}
+
+.next-chapter-heading .section-label {
+  margin-bottom: 20px;
+}
+
+.next-chapter-heading h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.06em;
+}
+
+.next-chapter-content {
+  padding-top: 20px;
+}
+
+.next-chapter-content p {
+  font-size: 11px;
+  line-height: 2;
+  margin-bottom: 25px;
+}
+
+.next-chapter-link {
+  width: 280px;
+  color: rgb(17, 17, 17);
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  padding: 17px 20px;
+}
+
+.next-chapter-link:hover {
+  opacity: 0.75;
+}
+
+@media (max-width: 768px) {
+  .next-chapter-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px 0px;
+    gap: 28px;
+  }
+}
+
+/* ==========================
+   EDITORIAL STORIES
+========================== */
+
+.editorial {
+  width: 100%;
+  background-color: #F7F6F2;
+  padding: 80px 0 100px;
+}
+
+.editorial-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+/* Editorial Heading */
+
+.editorial-heading {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.editorial-heading .section-label {
+  margin-bottom: 15px;
+}
+
+.editorial-heading h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+.editorial-description {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #666666;
+}
+
+.editorial-more {
+  position: absolute;
+  right: 0;
+  bottom: 5px;
+  font-size: 12px;
+}
+
+
+/* Editorial Grid */
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 7%;
+  row-gap: 45px;
+  align-items: center;
+}
+
+.editorial-item {
+  width: 100%;
+  min-width: 0;
+}
+
+.editorial-image {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.editorial-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.25 / 1;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.editorial-image:hover img {
+  transform: scale(1.04);
+}
+
+
+/* Editorial Caption */
+
+.editorial-caption {
+  margin-top: 12px;
+}
+
+.editorial-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #777777;
+}
+
+.editorial-caption h3 {
+  margin-top: 10px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.editorial-caption h3 a {
+  transition: opacity 0.3s;
+}
+
+.editorial-caption h3 a:hover {
+  opacity: 0.55;
+}
+
+
+/* Editorial Text Lists */
+
+.editorial-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.editorial-text a {
+  display: grid;
+  grid-template-columns: 25px 1fr 20px;
+  align-items: center;
+
+  padding: 15px 0;
+  border-bottom: 1px solid #E2E0D9;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  transition: opacity 0.3s;
+}
+
+.editorial-text a:first-child {
+  border-top: 1px solid #E2E0D9;
+}
+
+.editorial-text a:hover {
+  opacity: 0.55;
+}
+
+.editorial-text a span:first-child {
+  font-size: 8px;
+  color: #999999;
+}
+
+.editorial-text a span:last-child {
+  text-align: right;
+  font-size: 13px;
+}
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  width: 100%;
+  background-color: #111111;
+  color: #FFFFFF;
+  padding: 50px 0 20px;
+}
+
+.footer-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+/* Footer Main */
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 45px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.footer-brand p {
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: 0.12em;
+  color: #999999;
+}
+
+
+/* Footer Navigation */
+
+.footer-navigation {
+  display: flex;
+  gap: 65px;
+}
+
+.footer-nav-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav-column a {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #DDDDDD;
+  transition: color 0.3s;
+}
+
+.footer-nav-column a:hover {
+  color: #888888;
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding-top: 18px;
+  border-top: 1px solid #333333;
+
+  font-size: 11px;
+  color: #999999;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-bottom a {
+  transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+  color: #FFFFFF;
+}
+
+
+/* =====================================
+   ELYSE HEADER — STITCH STYLE
+===================================== */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  width: 100%;
+  padding: 26px 5%;
+
+  background: #f8f7f3;
+  border-bottom: 1px solid #e8e5de;
+}
+
+
+/* LOGO */
+
+.header .logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+
+  color: #1d1d1b;
+  text-decoration: none;
+}
+
+
+/* NAVIGATION */
+
+.header .nav {
+  justify-self: center;
+}
+
+.header .nav ul {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header .nav ul li a {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.header .nav ul li a:hover {
+  opacity: 0.5;
+}
+
+
+/* CONTACT BUTTON */
+
+.header-contact {
+  justify-self: end;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 22px;
+
+  border: 1px solid #d9d5cc;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: background 0.3s ease,
+    color 0.3s ease;
+}
+
+.header-contact:hover {
+  background: #1d1d1b;
+  color: #ffffff;
+}
+
+.editorial-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.editorial-heading h3 {
+  font-size: 20px;
+  font-weight: 100;
+  letter-spacing: 0.08em;
+  margin-bottom: 9px;
+  color: #666666;
+}
+
+.editorial-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s ease, gap 0.3s ease;
+}
+
+.editorial-more:hover {
+  color: #888;
+  gap: 16px;
+}
+
+.editorial-arrow {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.editorial-more:hover .editorial-arrow {
+  transform: translateX(5px);
+}
+
+.residences-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.residences-more span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.residences-more:hover {
+  color: #888;
+}
+
+.residences-more:hover span {
+  transform: translateX(5px);
+}
+
+
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #666666;
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.read-more span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.read-more:hover {
+  color: #888;
+  transform: translateX(-5px);
+}
+
+.read-more:hover span {
+  transform: translateX(5px);
+}
+
+.next-chapter-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background-color 0.3s ease;
+}
+
+.next-chapter-button span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.next-chapter-button:hover span {
+  transform: translate(4px, -4px);
+}
+
+/* CONTACT Arrow Hover */
+.next-chapter-link span:last-child {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.next-chapter-link:hover span:last-child {
+  transform: translate(4px, -4px);
+}
+
+
+.design-list li {
+  transition: color 0.3s ease;
+}
+
+.design-list li:hover {
+  color: #999999;
+}
+
+.design-list li:hover .design-number {
+  color: #999999;
+}
+
+.design-list li:hover .design-arrow {
+  color: #999999;
+}
+
+/* ==========================
+   HERO IMAGE ANIMATION
+========================== */
+
+.hero-image {
+  overflow: hidden;
+}
+
+.hero-image img {
+  opacity: 0;
+  transform: translateY(35px);
+  animation: heroImageReveal 1.5s ease-out 0.3s forwards;
+}
+
+@keyframes heroImageReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================
+   CONCEPT IMAGE ANIMATION
+========================== */
+
+.concept-image {
+  overflow: hidden;
+}
+
+.concept-image img {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 1.4s ease-out,
+    transform 1.4s ease-out;
+}
+
+.concept-image.is-visible img {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================
+   DESIGN IMAGE ANIMATION
+========================== */
+
+.design-image {
+  overflow: hidden;
+}
+
+.design-image img {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 1.4s ease-out,
+    transform 1.4s ease-out;
+}
+
+.design-image.is-visible img {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ヘッダーのサイズバランス微調整 */
+.header .logo {
+  font-size: 24px;
+  letter-spacing: 0.2em;
+}
+
+.header .nav ul {
+  gap: 40px;
+}
+
+.header .nav ul li a {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+}
+
+.header-contact {
+  padding: 11px 24px;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+/* =====================================
+   TOP PAGE — 洗練された全体アニメーション強化
+===================================== */
+
+/* ① HERO：見出し＆リード文も時間差で静かに出現 */
+@keyframes topHeroTextUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes topHeroPhotoIn {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(1.035);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-heading h1 {
+  opacity: 0;
+  animation: topHeroTextUp 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+}
+
+.hero-text {
+  opacity: 0;
+  animation: topHeroTextUp 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+
+.hero-image img {
+  opacity: 0;
+  animation: topHeroPhotoIn 1.75s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+}
+
+/* ② 共通スクロール出現（上品な余韻のイージング） */
+.top-reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.top-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 並び要素のわずかな時間差 */
+.top-delay-1 {
+  transition-delay: 0.18s;
+}
+
+.top-delay-2 {
+  transition-delay: 0.32s;
+}
+
+/* ③ DESIGN リストの繊細なホバー演出 */
+.design-list li {
+  transition: color 0.35s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.design-list li:hover {
+  transform: translateX(4px);
+}
+
+/* =====================================
+   TOP PAGE FULL REVEAL（確実に効かせる版）
+===================================== */
+
+@keyframes topHeroTextUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes topHeroPhotoIn {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(1.035);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-heading h1 {
+  opacity: 0;
+  animation: topHeroTextUp 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+}
+
+.hero-text {
+  opacity: 0;
+  animation: topHeroTextUp 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+
+.hero-image img {
+  opacity: 0;
+  animation: topHeroPhotoIn 1.75s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+}
+
+/* スクロールでふわっと現れる共通クラス */
+.top-reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1.35s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.top-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 既存の画像アニメと重なっても確実に表示されるようにする */
+.top-reveal.concept-image img,
+.top-reveal.design-image img,
+.top-reveal .concept-image img,
+.top-reveal .design-image img {
+  opacity: 1;
+  transform: none;
+  transition: none;
+}
+
+.top-delay-1 {
+  transition-delay: 0.18s;
+}
+
+.top-delay-2 {
+  transition-delay: 0.32s;
+}
+
+/* =====================================
+   MOBILE HAMBURGER & DRAWER MENU
+===================================== */
+
+.hamburger {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  /* スマホではPC用ナビとヘッダー内CONTACTを隠す */
+  .header .nav,
+  .header .header-contact {
+    display: none;
+  }
+
+  .header {
+    position: relative;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+  }
+
+  /* 2本線のミニマルなハンバーガーボタン */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 1px;
+    background-color: #1d1d1b;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.25s ease;
+  }
+
+  /* 開いたときは「×」に */
+  .hamburger.is-open span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .hamburger.is-open span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  /* スライド＆フェードで開くメニュー画面 */
+  .mobile-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: #f8f7f3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0.4s ease;
+  }
+
+  .mobile-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .mobile-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .mobile-nav a {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 0.14em;
+    color: #1d1d1b;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .mobile-nav a:hover {
+    opacity: 0.5;
+  }
+}
+
+/* PC表示の改行切り替え */
+.sp-only {
+  display: none;
+}
+
+.pc-only {
+  display: inline;
+}
+
+/* スマホ表示（768px以下）の改行切り替え */
+@media (max-width: 768px) {
+  .sp-only {
+    display: inline;
+  }
+
+  .pc-only {
+    display: none;
+  }
+}
+
+/* =====================================
+   NEXT CHAPTER — MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .next-chapter {
+    padding: 56px 0;
+  }
+
+  .next-chapter-inner {
+    width: 88%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: start;
+  }
+
+  .next-chapter-heading .section-label {
+    margin-bottom: 12px;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+  }
+
+  .next-chapter-heading h2 {
+    font-size: clamp(19px, 5.2vw, 24px);
+    line-height: 1.65;
+    letter-spacing: 0.03em;
+  }
+
+  .next-chapter-content {
+    padding-top: 0;
+  }
+
+  .next-chapter-content p {
+    font-size: 12px;
+    line-height: 2;
+    margin-bottom: 24px;
+    color: #e5e4e0;
+  }
+
+  .next-chapter-link {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 16px 20px;
+  }
+}
+
+/* =====================================
+   EDITORIAL STORIES — MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .editorial {
+    padding: 64px 0 76px;
+  }
+
+  .editorial-inner {
+    width: 90%;
+  }
+
+  /* 見出しエリアを縦に整理 */
+  .editorial-heading {
+    margin-bottom: 32px;
+  }
+
+  .editorial-title {
+    font-size: clamp(32px, 9vw, 42px);
+    margin-bottom: 12px;
+  }
+
+  .editorial-heading h3 {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+  }
+
+  .editorial-description {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .editorial-more {
+    position: static;
+    display: inline-flex;
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  /* 2カラムグリッドを1カラム（縦積み）に */
+  .editorial-grid {
+    grid-template-columns: 1fr;
+    row-gap: 36px;
+    align-items: start;
+  }
+
+  .editorial-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .editorial-caption h3 {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  /* テキストリストの行間・文字サイズをスマホ向けに */
+  .editorial-text a {
+    grid-template-columns: 26px 1fr 20px;
+    padding: 13px 0;
+    font-size: 13px;
+    line-height: 1.65;
+    gap: 6px;
+  }
+}
+
+.editorial-group {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .editorial-group {
+    gap: 20px;
+  }
+}
+
+/* =====================================
+   EDITORIAL LIST — HOVER SLIDE (PC & SP)
+===================================== */
+.editorial-text a {
+  transition: color 0.35s ease,
+              transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              opacity 0.35s ease;
+}
+
+.editorial-text a:hover {
+  transform: translateX(4px);
+  color: #888888;
+  opacity: 1;
+}
+
+.editorial-text a span:first-child,
+.editorial-text a span:last-child {
+  transition: color 0.35s ease,
+              transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-text a:hover span:first-child,
+.editorial-text a:hover span:last-child {
+  color: #888888;
+}
+
+/* =====================================
+   EDITORIAL 02 — PC左リスト・右画像 / SP上画像・下リスト
+===================================== */
+@media (min-width: 769px) {
+  .editorial-grid .editorial-text-left {
+    order: 3;
+  }
+
+  .editorial-grid .editorial-item-right {
+    order: 4;
+  }
+}
+
+@media (max-width: 768px) {
+  .editorial-grid .editorial-item-right {
+    order: 3;
+  }
+
+  .editorial-grid .editorial-text-left {
+    order: 4;
+  }
+}
+
+/* =====================================
+   RESIDENCES MORE — テキストは左、矢印は右へ
+===================================== */
+.residences-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #222222;
+  transition: color 0.35s ease;
+}
+
+.residences-more span {
+  display: inline-block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.residences-more:hover {
+  color: #888888;
+}
+
+/* テキスト部分（最初の要素）を左へ */
+.residences-more:hover > :first-child {
+  transform: translateX(-4px);
+}
+
+/* 矢印（span）を右へ */
+.residences-more:hover span {
+  transform: translateX(5px);
+}
+
+/* =====================================
+   PROPERTY CONCEPT — SPACING TWEAK (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  /* 「01 / THE CONCEPT」とメイン見出しの間の余白を少し縮める */
+  .property-concept .concept-title .section-label {
+    margin-bottom: 10px !important;
+  }
+
+  /* 見出し上下の余白もスマホ向けにスッキリ */
+  .property-concept .concept-title h2 {
+    margin-top: 0 !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+/* =====================================
+   FOOTER BOTTOM — RIGHT ALIGN MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-bottom-links {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+}

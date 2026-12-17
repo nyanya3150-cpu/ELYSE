@@ -1,0 +1,1333 @@
+/* =========================
+   Base
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F4F0;
+  color: #222222;
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-label {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: #888888;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.header {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  letter-spacing: 0.18em;
+}
+
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav a {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  transition: opacity 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.5;
+}
+
+
+/* =========================
+   Property Hero
+========================= */
+
+.property-hero {
+  width: 90%;
+  max-width: 1440px;
+  margin: 65px auto 0;
+}
+
+.property-heading {
+  margin-bottom: 32px;
+}
+
+/* 上段：左右の端揃え */
+.property-heading-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.property-heading-top .section-label {
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: #888888;
+}
+
+.property-location {
+  margin-top: 0;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #888888;
+  text-align: right;
+}
+
+/* 下段：大見出しと右下のタグラインを下端（ベースライン）揃え */
+.property-heading-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 24px;
+}
+
+.property-heading-bottom h1 {
+  margin-top: 0;
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 52px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  line-height: 1.1;
+  color: #1D1D1B;
+}
+
+.property-tagline {
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: #555555;
+  text-align: right;
+}
+
+.property-main-image {
+  width: 100%;
+  height: 850px;
+}
+
+/* スマホ表示時は縦にスッキリ並べる */
+@media (max-width: 768px) {
+
+  .property-heading-top,
+  .property-heading-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .property-location,
+  .property-tagline {
+    text-align: left;
+  }
+
+  .property-heading-bottom h1 {
+    font-size: 36px;
+  }
+
+  .property-tagline {
+    font-size: 15px;
+  }
+
+  .property-main-image {
+    height: 450px;
+  }
+}
+
+
+/* =========================
+   Concept
+========================= */
+
+.property-concept {
+  width: 90%;
+  max-width: 1440px;
+  min-height: 400px;
+  margin: 110px auto;
+  padding: 85px 6%;
+  background-color: #111111;
+  color: #FFFFFF;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 10%;
+}
+
+.concept-title h2 {
+  margin-bottom: 60px;
+  font-family: "Noto Serif JP", serif;
+  font-size: 40px;
+  font-weight: 200;
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+}
+
+
+
+.concept-title .section-label {
+  margin-bottom: 40px;
+  color: #999999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.concept-title .section-label::after {
+  content: "";
+  display: block;
+  margin-top: 20px;
+  width: 220%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.35);
+}
+
+
+
+.concept-description p {
+  font-size: 13px;
+  margin-top: 80px;
+  line-height: 2.5;
+  letter-spacing: 0.05em;
+  color: #DDDDDD;
+}
+
+
+
+/* =========================
+   Gallery
+========================= */
+
+.property-gallery {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto 110px;
+}
+
+.gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 35px;
+}
+
+.gallery-heading h2 {
+  margin-top: 12px;
+  font-family: "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.gallery-caption {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #888888;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 45px 30px;
+  align-items: start;
+}
+
+.gallery-item {
+  height: 280px;
+}
+
+.gallery-item-large {
+  height: 340px;
+}
+
+.gallery-item-wide {
+  grid-column: 1 / 3;
+  width: 100%;
+  height: 560px;
+  justify-self: center;
+}
+
+.gallery-item figcaption {
+  margin-top: 10px;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #888888;
+}
+
+/* =========================
+   Gallery 共通レイアウト（01〜03）
+========================= */
+.property-gallery {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto 110px;
+}
+
+.property-gallery .gallery-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 16px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid #D8D6CF;
+}
+
+.property-gallery .gallery-heading .section-label {
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: #888888;
+  margin-bottom: 10px;
+}
+
+.property-gallery .gallery-heading h2 {
+  margin-top: 0;
+  font-family: "Times New Roman", Georgia, serif;
+  font-size: 40px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.property-gallery .gallery-caption {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #888888;
+  padding-bottom: 4px;
+}
+
+/* 2カラムグリッド（上段は下端を揃えてFigmaのバランスに） */
+.property-gallery .gallery-grid {
+  display: grid;
+  grid-template-columns: 1.38fr 1fr;
+  column-gap: 32px;
+  row-gap: 56px;
+  align-items: end;
+}
+
+.property-gallery .gallery-item {
+  width: 100%;
+  height: auto;
+}
+
+.property-gallery .gallery-img-box {
+  width: 100%;
+  overflow: hidden;
+}
+
+.property-gallery .gallery-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* 01：左・やや横長 */
+.property-gallery .gallery-item-01 .gallery-img-box {
+  aspect-ratio: 1.45 / 1;
+}
+
+/* 02：右・少しコンパクト */
+.property-gallery .gallery-item-02 .gallery-img-box {
+  aspect-ratio: 1.35 / 1;
+}
+
+/* 03：下段・横幅いっぱいの外観カット（中央〜右寄りにしたい場合は幅や配置を調整可能） */
+.property-gallery .gallery-item-03 {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.property-gallery .gallery-item-03 .gallery-img-box {
+  aspect-ratio: 2.1 / 1;
+}
+
+/* キャプション：左に英字、右端に日本語 */
+.property-gallery figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #888888;
+}
+
+/* スマホ表示 */
+@media (max-width: 768px) {
+  .property-gallery .gallery-grid {
+    grid-template-columns: 1fr;
+    row-gap: 36px;
+    align-items: start;
+  }
+
+  .property-gallery .gallery-item-01 .gallery-img-box,
+  .property-gallery .gallery-item-02 .gallery-img-box {
+    aspect-ratio: 4 / 3;
+  }
+
+  .property-gallery .gallery-item-03 .gallery-img-box {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+/* =========================
+   Property Information
+========================= */
+
+.property-info {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto 100px;
+  padding: 55px 5%;
+  background-color: #EEEDE5;
+
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 10%;
+}
+
+.info-heading h2 {
+  margin-top: 15px;
+  font-family: "Noto Serif JP", serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.info-list div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  padding: 17px 0;
+  border-bottom: 1px solid #D5D3CB;
+  font-size: 14px;
+}
+
+.info-list dt {
+  color: #777777;
+}
+
+.info-list dd {
+  color: #222222;
+}
+
+/* =========================
+   Contact（Figma完全再現版）
+========================= */
+
+.property-contact {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto 100px;
+  padding: 72px 5%;
+  border-top: 1px solid #D8D6CF;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Figma通り上下中央でピタッと揃える！ */
+  gap: 48px;
+}
+
+.contact-heading .section-label {
+  font-size: 12px;
+  margin-bottom: 45px;
+  letter-spacing: 0.16em;
+  color: #888888;
+}
+
+.contact-heading h2 {
+  margin-top: 18px;
+  font-family: "Noto Serif JP", serif;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.55;
+  letter-spacing: 0.05em;
+  color: #1D1D1B;
+}
+
+/* 右側：テキスト＋ボタンを左揃えで縦積み */
+.contact-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+  max-width: 360px;
+}
+
+.contact-text {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.05em;
+  color: #666666;
+  text-align: left;
+}
+
+.contact-link {
+  width: 280px;
+  padding: 16px 22px;
+  background-color: #1D1D1B;
+  color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* CONTACT Hover */
+.contact-link:hover {
+  background-color: #eeeeee;
+  color: #1D1D1B;
+}
+
+.contact-link span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.contact-link:hover span {
+  transform: translate(4px, -4px);
+}
+
+/* スマホ表示 */
+@media (max-width: 768px) {
+  .property-contact {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 50px 0;
+    gap: 28px;
+  }
+
+  .contact-heading h2 {
+    font-size: 26px;
+  }
+
+  .contact-action,
+  .contact-link {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  width: 100%;
+  background-color: #111111;
+  color: #FFFFFF;
+  padding: 50px 0 20px;
+}
+
+.footer-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+/* Footer Main */
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 45px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.footer-brand p {
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: 0.12em;
+  color: #999999;
+}
+
+
+/* Footer Navigation */
+
+.footer-navigation {
+  display: flex;
+  gap: 65px;
+}
+
+.footer-nav-column {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav-column a {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #DDDDDD;
+  transition: color 0.3s;
+}
+
+.footer-nav-column a:hover {
+  color: #888888;
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding-top: 18px;
+  border-top: 1px solid #333333;
+
+  font-size: 11px;
+  color: #999999;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-bottom a {
+  transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+  color: #FFFFFF;
+}
+
+/* =====================================
+   ELYSE HEADER — STITCH STYLE
+===================================== */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  width: 100%;
+  padding: 26px 5%;
+
+  background: #f8f7f3;
+  border-bottom: 1px solid #e8e5de;
+}
+
+
+/* LOGO */
+
+.header .logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+
+  color: #1d1d1b;
+  text-decoration: none;
+}
+
+
+/* NAVIGATION */
+
+.header .nav {
+  justify-self: center;
+}
+
+.header .nav ul {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header .nav ul li a {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.header .nav ul li a:hover {
+  opacity: 0.5;
+}
+
+
+/* CONTACT BUTTON */
+
+.header-contact {
+  justify-self: end;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 22px;
+
+  border: 1px solid #d9d5cc;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: background 0.3s ease,
+    color 0.3s ease;
+}
+
+.header-contact:hover {
+  background: #1d1d1b;
+  color: #ffffff;
+}
+
+
+
+/* The Solis House Main Image */
+.solis-main-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* The Solis House Gallery Exterior */
+.solis-gallery-exterior {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.solis-main-image {
+  width: 100%;
+  height: 850px;
+  margin-left: 0;
+}
+
+
+
+/* Villa Serein Main Image */
+.serein-main-image {
+  width: 100%;
+  margin-left: 0;
+}
+
+
+
+/* The Solis House - Gallery Caption */
+
+.solis-gallery-caption {
+  position: static;
+}
+
+.solis-gallery-caption figcaption {
+  position: static;
+  margin-top: 10px;
+  margin-left: 420px;
+  text-align: left;
+  color: #888888;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+/* =========================
+   Villa Serein Gallery
+========================= */
+
+.serein-gallery {
+  margin-top: 120px;
+}
+
+/* Gallery Heading */
+
+.serein-gallery .gallery-heading {
+  align-items: end;
+  padding-bottom: 18px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #D8D6CF;
+}
+
+.serein-gallery .gallery-heading .section-label {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  margin-bottom: 12px;
+}
+
+.serein-gallery .gallery-heading h2 {
+  margin-top: 0;
+  font-family: "Times New Roman", serif;
+  font-size: 40px;
+  font-weight: 400;
+}
+
+.serein-gallery .gallery-caption {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: #888888;
+  padding-bottom: 5px;
+}
+
+/* Gallery Grid */
+
+.serein-gallery-grid {
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 38px 30px;
+  align-items: start;
+}
+
+/* Image 01 */
+
+.serein-gallery-grid .gallery-item {
+  height: auto;
+}
+
+.serein-gallery-item-01 img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.55 / 1;
+  object-fit: cover;
+}
+
+/* Image 02 */
+
+.serein-gallery-item-02 img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.3 / 1;
+  object-fit: cover;
+}
+
+/* Image 03 */
+
+.serein-gallery-item-03 {
+  grid-column: 1 / 3;
+  width: 80%;
+  justify-self: end;
+}
+
+.serein-gallery-item-03 img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.2 / 1;
+  object-fit: cover;
+}
+
+/* Image Captions */
+
+.serein-gallery-grid figcaption {
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #888888;
+}
+
+/* =========================
+   Solis House Gallery（4枚・下段03&04横並び）
+========================= */
+.gallery-solis .gallery-row-top {
+  display: grid;
+  grid-template-columns: 1.38fr 1fr;
+  column-gap: 32px;
+  align-items: end;
+  margin-bottom: 56px;
+}
+
+.gallery-solis .gallery-row-top .gallery-item-01 .gallery-img-box {
+  aspect-ratio: 1.45 / 1;
+}
+
+.gallery-solis .gallery-row-top .gallery-item-02 .gallery-img-box {
+  aspect-ratio: 1.35 / 1;
+}
+
+/* 下段：03（住宅外観）と 04（寝室）を横並び */
+.gallery-solis .gallery-row-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1.38fr;
+  column-gap: 32px;
+  align-items: start;
+}
+
+.gallery-solis .gallery-row-bottom .gallery-item-03,
+.gallery-solis .gallery-row-bottom .gallery-item-04 {
+  grid-column: auto;
+  width: 100%;
+  max-width: none;
+  justify-self: stretch;
+}
+
+.gallery-solis .gallery-row-bottom .gallery-item-03 .gallery-img-box {
+  aspect-ratio: 1.35 / 1;
+}
+
+.gallery-solis .gallery-row-bottom .gallery-item-04 .gallery-img-box {
+  aspect-ratio: 1.45 / 1;
+}
+
+/* 03の外観画像も枠いっぱいに綺麗に収める */
+.gallery-solis .solis-gallery-exterior {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* キャプションのズレ防止 */
+.gallery-solis figcaption {
+  position: static;
+  margin-left: 0;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #888888;
+}
+
+/* スマホ表示 */
+@media (max-width: 768px) {
+
+  .gallery-solis .gallery-row-top,
+  .gallery-solis .gallery-row-bottom {
+    grid-template-columns: 1fr;
+    row-gap: 36px;
+    margin-bottom: 36px;
+  }
+
+  .gallery-solis .gallery-img-box {
+    aspect-ratio: 4 / 3 !important;
+  }
+}
+
+/* タグラインを少し繊細にして主役タイトルを引き立てる */
+.property-tagline {
+  font-size: 18px;
+  color: #666666;
+}
+
+/* キャプションの日英バランス微調整（日本語を1pxだけ小さく） */
+.property-gallery figcaption span:last-child,
+.gallery-solis figcaption span:last-child {
+  font-size: 11px;
+}
+
+
+/* ヘッダーのサイズバランス微調整 */
+.header .logo {
+  font-size: 24px;
+  letter-spacing: 0.2em;
+}
+
+.header .nav ul {
+  gap: 40px;
+}
+
+.header .nav ul li a {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+}
+
+.header-contact {
+  padding: 11px 24px;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+/* =====================================
+   控えめで洗練されたアニメーション
+===================================== */
+
+/* ① Hero：ページ読み込み時の静かな出現 */
+@keyframes heroTextFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroImageReveal {
+  0% {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.property-heading {
+  animation: heroTextFadeUp 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.property-main-image {
+  overflow: hidden;
+  /* ズームアウト時に枠からはみ出さないように */
+}
+
+.property-main-image img {
+  opacity: 0;
+  animation: heroImageReveal 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
+}
+
+/* ② スクロールでふわっと現れる共通クラス */
+.fade-up {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 横並びの2枚目にほんの少しだけ時間差をつける */
+.fade-delay {
+  transition-delay: 0.18s;
+}
+
+/* ③ ギャラリー画像のホバー演出（ゆっくり奥行きが出るズーム） */
+.gallery-img-box img,
+.gallery-item img {
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-item:hover .gallery-img-box img,
+.gallery-item:hover img {
+  transform: scale(1.03);
+}
+
+/* =====================================
+   MOBILE HAMBURGER & DRAWER MENU
+===================================== */
+
+.hamburger {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  /* スマホではPC用ナビとヘッダー内CONTACTを隠す */
+  .header .nav,
+  .header .header-contact {
+    display: none;
+  }
+
+  .header {
+    position: relative;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+  }
+
+  /* 2本線のミニマルなハンバーガーボタン */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 1px;
+    background-color: #1d1d1b;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.25s ease;
+  }
+
+  /* 開いたときは「×」に */
+  .hamburger.is-open span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .hamburger.is-open span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  /* スライド＆フェードで開くメニュー画面 */
+  .mobile-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: #f8f7f3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0.4s ease;
+  }
+
+  .mobile-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .mobile-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .mobile-nav a {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 0.14em;
+    color: #1d1d1b;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .mobile-nav a:hover {
+    opacity: 0.5;
+  }
+}
+
+/* =====================================
+   PROPERTY CONCEPT — MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .property-concept {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 56px 6%;
+  }
+
+  .property-concept .concept-title,
+  .property-concept .concept-description {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .property-concept .concept-title h2 {
+    font-size: clamp(22px, 6.2vw, 28px);
+    line-height: 1.55;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+
+  .property-concept .concept-description p {
+    font-size: 13px;
+    line-height: 2.0;
+    margin-top: 50px;
+  }
+}
+
+/* =====================================
+   PROPERTY CONCEPT — SCROLL REVEAL
+===================================== */
+.property-concept .top-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 1.3s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.property-concept .top-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.property-concept .top-delay-1 {
+  transition-delay: 0.18s;
+}
+
+
+/* =====================================
+   SOLIS ONLY — MAIN IMAGE MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .property-main-image.solis-main-image {
+    width: 100% !important;
+    height: 300px !important;
+    max-height: 300px !important;
+    overflow: hidden !important;
+  }
+
+  .property-main-image.solis-main-image img.solis-main-photo,
+  .solis-main-photo {
+    width: 100% !important;
+    height: 300px !important;
+    max-height: 300px !important;
+    aspect-ratio: auto !important;
+    object-fit: cover !important;
+    display: block !important;
+  }
+}
+
+/* =====================================
+   PROPERTY INFO — MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .property-info {
+    width: 90%;
+    margin: 0 auto 64px;
+    padding: 36px 6%;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .info-heading h2 {
+    margin-top: 8px;
+    font-size: 20px;
+  }
+
+  .info-list div {
+    grid-template-columns: 92px 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .info-list dt,
+  .info-list dd {
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* =====================================
+   PROPERTY HERO — TITLE & TAGLINE ROW (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .property-heading {
+    margin-bottom: 14px;
+  }
+
+  /* 物件名（左）とタグライン（右）を横並び */
+  .property-heading-bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .property-heading-bottom h1 {
+    font-size: clamp(24px, 6.8vw, 32px);
+    line-height: 1.15;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .property-tagline {
+    font-size: clamp(10px, 2.7vw, 12px);
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+    color: #555555;
+    text-align: right;
+    white-space: nowrap;
+    margin-bottom: 0;
+  }
+}
+
+/* =====================================
+   FOOTER BOTTOM — RIGHT ALIGN MOBILE (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-bottom-links {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+}

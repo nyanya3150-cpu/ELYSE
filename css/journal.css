@@ -1,0 +1,1117 @@
+/* =========================
+   Base
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #F5F4F0;
+  color: #222222;
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section-label {
+  font-size: 9px;
+  letter-spacing: 0.12em;
+  color: #888888;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.header {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 32px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header .logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: #1d1d1b;
+  text-decoration: none;
+}
+
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav a {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  transition: opacity 0.3s;
+}
+
+.nav a:hover {
+  opacity: 0.5;
+}
+
+
+
+/* =====================================
+   JOURNAL PAGE
+===================================== */
+
+.journal-hero {
+  padding: 100px 5% 80px;
+  background: #f8f7f3;
+  color: #1d1d1b;
+}
+
+.journal-hero-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 60px;
+  margin-bottom: 48px;
+}
+
+.journal-eyebrow {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: #77736c;
+  margin-bottom: 16px;
+}
+
+.journal-hero-title h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(54px, 7vw, 94px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+.journal-intro {
+  width: 36%;
+  max-width: 430px;
+  margin-top: 50px;
+  font-size: 14px;
+  line-height: 2.0;
+  letter-spacing: 0.04em;
+}
+
+/* JOURNAL INTRO LEAD */
+
+.journal-intro-lead {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+  top: -8px;
+  margin-bottom: 4px;
+}
+
+
+.journal-hero-image {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+}
+
+.journal-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.journal-image-caption {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-bottom: 1px solid #d9d5cd;
+  padding-bottom: 14px;
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  color: #77736c;
+}
+
+
+/* =====================================
+   FEATURED PROPERTY STORY
+===================================== */
+
+.featured-story {
+  background: #191918;
+  color: #f8f7f3;
+  padding: 75px 5% 85px;
+}
+
+.featured-story-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.featured-story-label {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #494844;
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  color: #b8b5ae;
+  margin-bottom: 32px;
+}
+
+.featured-property {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 7%;
+}
+
+.featured-property-image {
+  display: block;
+  height: 340px;
+  overflow: hidden;
+}
+
+.featured-property-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.featured-property-image:hover img {
+  transform: scale(1.03);
+}
+
+.featured-location {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: #b7b2a8;
+  margin-bottom: 16px;
+}
+
+.featured-property-content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(27px, 3vw, 40px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.featured-description {
+  font-size: 14px;
+  line-height: 2.2;
+  color: #d1cec7;
+  margin-bottom: 32px;
+}
+
+.journal-read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.journal-read-more:hover {
+  opacity: 0.6;
+}
+
+
+/* =====================================
+   LATEST STORIES
+===================================== */
+
+.latest-stories {
+  background: #f8f7f3;
+  color: #1d1d1b;
+  padding: 100px 5%;
+}
+
+.latest-stories-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.latest-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 45px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dedbd4;
+}
+
+.latest-heading h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(36px, 4vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+}
+
+.latest-description {
+  font-size: 13px;
+  line-height: 2;
+  color: #77736c;
+  margin-bottom: 11px;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.story-card {
+  min-width: 0;
+}
+
+.story-image {
+  display: block;
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.story-image:hover img {
+  transform: scale(1.04);
+}
+
+.story-category {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  color: #89847a;
+  margin-bottom: 12px;
+}
+
+.story-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-bottom: 13px;
+}
+
+.story-description {
+  font-size: 13px;
+  line-height: 2;
+  color: #6e6a63;
+  margin-bottom: 20px;
+}
+
+.story-link {
+  display: inline-block;
+  color: #252421;
+  font-size: 9px;
+  letter-spacing: 0.13em;
+  text-decoration: none;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #99948a;
+}
+
+
+/* =====================================
+   EDITORIAL FEATURE
+===================================== */
+
+.editorial-feature {
+  background: #eeece6;
+  padding: 100px 5%;
+  color: #1d1d1b;
+}
+
+.editorial-feature-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 8%;
+}
+
+.editorial-feature-content h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(34px, 4vw, 50px);
+  font-weight: 400;
+  line-height: 1.18;
+  margin-bottom: 20px;
+}
+
+.editorial-location {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #77736c;
+  margin-bottom: 26px;
+}
+
+.editorial-description {
+  font-size: 14px;
+  line-height: 2.2;
+  margin-bottom: 30px;
+}
+
+.editorial-details {
+  border-top: 1px solid #c9c5bc;
+  margin-bottom: 30px;
+}
+
+.editorial-details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid #c9c5bc;
+}
+
+.editorial-details span {
+  font-size: 12px;
+  letter-spacing: 0.13em;
+  color: #77736c;
+  flex-shrink: 0;
+}
+
+.editorial-details p {
+  font-size: 12px;
+  text-align: right;
+}
+
+.editorial-link {
+  font-size: 8px;
+}
+
+.editorial-feature-image {
+  display: block;
+  height: 510px;
+  overflow: hidden;
+}
+
+.editorial-feature-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.editorial-feature-image:hover img {
+  transform: scale(1.03);
+}
+
+
+
+/* =====================================
+   EDITORIAL TYPOGRAPHY
+===================================== */
+
+.journal-hero-title h1,
+.latest-heading h2,
+.featured-property-content h2,
+.editorial-feature-content h2,
+.story-card h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 300;
+  letter-spacing: -0.035em;
+}
+
+
+
+
+/* =====================================
+   COMMON LINK ADJUSTMENTS
+===================================== */
+
+.journal-hero a,
+.featured-story a,
+.latest-stories a,
+.editorial-feature a {
+  text-decoration: none;
+}
+
+
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+  width: 100%;
+  background-color: #111111;
+  color: #FFFFFF;
+  padding: 50px 0 20px;
+}
+
+.footer-inner {
+  width: 90%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+
+/* Footer Main */
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 45px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+}
+
+.footer-brand p {
+  font-size: 11px;
+  line-height: 1.8;
+  letter-spacing: 0.12em;
+  color: #999999;
+}
+
+
+/* Footer Navigation */
+
+.footer-navigation {
+  display: flex;
+  gap: 65px;
+}
+
+.footer-nav-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav-column a {
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: #DDDDDD;
+  transition: color 0.3s;
+}
+
+.footer-nav-column a:hover {
+  color: #888888;
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding-top: 18px;
+  border-top: 1px solid #333333;
+
+  font-size: 11px;
+  color: #999999;
+}
+
+.footer-bottom-links {
+  display: flex;
+  gap: 25px;
+}
+
+.footer-bottom a {
+  transition: color 0.3s;
+}
+
+.footer-bottom a:hover {
+  color: #FFFFFF;
+}
+
+/* =====================================
+   ELYSE HEADER — STITCH STYLE
+===================================== */
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  width: 100%;
+  padding: 26px 5%;
+
+  background: #f8f7f3;
+  border-bottom: 1px solid #e8e5de;
+}
+
+
+
+
+/* NAVIGATION */
+
+.header .nav {
+  justify-self: center;
+}
+
+.header .nav ul {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header .nav ul li a {
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.13em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: opacity 0.3s ease;
+}
+
+.header .nav ul li a:hover {
+  opacity: 0.5;
+}
+
+
+/* CONTACT BUTTON */
+
+.header-contact {
+  justify-self: end;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 22px;
+
+  border: 1px solid #d9d5cc;
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+
+  color: #292825;
+  text-decoration: none;
+
+  transition: background 0.3s ease,
+    color 0.3s ease;
+}
+
+.header-contact:hover {
+  background: #1d1d1b;
+  color: #ffffff;
+}
+
+/* Logo weight adjustment */
+.header .logo {
+  font-weight: 500;
+  -webkit-text-stroke: 0.2px currentColor;
+}
+
+/* ヘッダーのサイズバランス微調整 */
+.header .logo {
+  font-size: 24px;
+  letter-spacing: 0.2em;
+}
+
+.header .nav ul {
+  gap: 40px;
+}
+
+.header .nav ul li a {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+}
+
+.header-contact {
+  padding: 11px 24px;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+/* =====================================
+   JOURNAL ANIMATION（ワンテンポゆっくり・余韻重視）
+===================================== */
+
+/* ① Hero：読み込み時の静かな出現 */
+@keyframes jHeroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes jHeroPhotoReveal {
+  0% {
+    opacity: 0;
+    transform: scale(1.045);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.journal-hero-heading {
+  animation: jHeroFadeUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.journal-hero-image img {
+  opacity: 0;
+  animation: jHeroPhotoReveal 2.1s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards;
+}
+
+.journal-image-caption {
+  opacity: 0;
+  animation: jHeroFadeUp 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.7s forwards;
+}
+
+/* ② スクロール連動フェードアップ */
+.j-fade-up {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1.45s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.j-fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 3カード並びの時間差（少しゆとりを持たせて流れるリズムに） */
+.j-delay-1 {
+  transition-delay: 0.22s;
+}
+
+.j-delay-2 {
+  transition-delay: 0.44s;
+}
+
+/* ③ 記事画像のホバーズーム（じんわり奥行きが出る速度に） */
+.featured-property-image img,
+.story-image img,
+.editorial-feature-image img {
+  transition: transform 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.featured-property-image:hover img,
+.story-image:hover img,
+.editorial-feature-image:hover img {
+  transform: scale(1.035);
+}
+
+/* 記事タイトルの控えめな変化 */
+.story-card h3 {
+  transition: opacity 0.5s ease;
+}
+
+.story-card:hover h3 {
+  opacity: 0.65;
+}
+
+/* =====================================
+   LATEST STORIES だけワントーンゆっくりに微調整
+===================================== */
+
+.latest-stories .j-fade-up {
+  transform: translateY(30px);
+  transition: opacity 1.85s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 3枚のカードの時間差も少しだけ長めに */
+.latest-stories .j-delay-1 {
+  transition-delay: 0.32s;
+}
+
+.latest-stories .j-delay-2 {
+  transition-delay: 0.64s;
+}
+
+/* =====================================
+   EDITORIAL FEATURE：画像のみアニメーション
+===================================== */
+
+.editorial-feature-image.j-fade-up {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 1.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-feature-image.j-fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ホバー時のじんわりズーム（すでに表示された後にスムーズに効かせる） */
+.editorial-feature-image.j-fade-up.is-visible:hover img {
+  transform: scale(1.035);
+}
+
+/* =====================================
+   MOBILE HAMBURGER & DRAWER MENU
+===================================== */
+
+.hamburger {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 768px) {
+
+  /* スマホではPC用ナビとヘッダー内CONTACTを隠す */
+  .header .nav,
+  .header .header-contact {
+    display: none;
+  }
+
+  .header {
+    position: relative;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+  }
+
+  /* 2本線のミニマルなハンバーガーボタン */
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 24px;
+    height: 1px;
+    background-color: #1d1d1b;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.25s ease;
+  }
+
+  /* 開いたときは「×」に */
+  .hamburger.is-open span:first-child {
+    transform: translateY(4px) rotate(45deg);
+  }
+
+  .hamburger.is-open span:last-child {
+    transform: translateY(-4px) rotate(-45deg);
+  }
+
+  /* スライド＆フェードで開くメニュー画面 */
+  .mobile-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: #f8f7f3;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0.4s ease;
+  }
+
+  .mobile-menu.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .mobile-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .mobile-nav a {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 0.14em;
+    color: #1d1d1b;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .mobile-nav a:hover {
+    opacity: 0.5;
+  }
+}
+
+/* =====================================
+   JOURNAL HERO — MOBILE LAYOUT (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+  .journal-hero {
+    padding: 40px 6% 48px;
+  }
+
+  /* タイトル群（左上）と紹介文（画像の真上）を縦積みに */
+  .journal-hero-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 28px;
+  }
+
+  .journal-hero-title {
+    width: 100%;
+  }
+
+  .journal-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    margin-bottom: 10px;
+  }
+
+  .journal-hero-title h1 {
+    font-size: clamp(42px, 12vw, 56px);
+    line-height: 1.0;
+    letter-spacing: -0.03em;
+  }
+
+  /* 画像の真上に全幅でゆったり配置 */
+  .journal-intro {
+    width: 100%;
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.9;
+    letter-spacing: 0.03em;
+  }
+
+  .journal-intro-lead {
+    font-size: 15px;
+    top: 0;
+    margin-bottom: 8px;
+  }
+
+  /* ヒーロー画像もスマホ向けに高さ調整 */
+  .journal-hero-image {
+    height: 240px;
+  }
+
+  .journal-image-caption {
+    flex-direction: column;
+    gap: 4px;
+    font-size: 10px;
+    padding-top: 10px;
+    padding-bottom: 12px;
+  }
+}
+
+/* =====================================
+   JOURNAL — MOBILE LAYOUT (<= 768px)
+===================================== */
+@media (max-width: 768px) {
+
+  /* ----- 1. FEATURED PROPERTY STORY ----- */
+  .featured-story {
+    padding: 52px 6% 60px;
+  }
+
+  .featured-story-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+  }
+
+  .featured-property {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .featured-property-image {
+    height: 240px;
+  }
+
+  .featured-location {
+    font-size: 11px;
+    margin-bottom: 10px;
+  }
+
+  .featured-property-content h2 {
+    font-size: clamp(26px, 7.2vw, 32px);
+    line-height: 1.25;
+    margin-bottom: 14px;
+  }
+
+  .featured-description {
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 0;
+  }
+
+  /* ----- 2. LATEST STORIES ----- */
+  .latest-stories {
+    padding: 64px 6%;
+  }
+
+  .latest-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+  }
+
+  .latest-heading h2 {
+    font-size: 32px;
+  }
+
+  .latest-description {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .story-image {
+    height: 220px;
+    margin-bottom: 16px;
+  }
+
+  .story-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .story-description {
+    margin-bottom: 0;
+  }
+
+  /* ----- 3. EDITORIAL FEATURE ----- */
+  .editorial-feature {
+    padding: 64px 6%;
+  }
+
+  .editorial-feature-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* スマホでは画像を先に、説明を下に */
+  .editorial-feature-image {
+    order: -1;
+    height: 260px;
+  }
+
+  .editorial-feature-content h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+
+  .editorial-location {
+    margin-bottom: 18px;
+  }
+
+  .editorial-description {
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 24px;
+  }
+
+  .editorial-details div {
+    padding: 12px 0;
+  }
+/* ----- 4. FOOTER ----- */
+  .footer {
+    padding: 44px 0 24px;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    gap: 32px;
+    padding-bottom: 32px;
+  }
+
+  .footer-navigation {
+    gap: 44px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .footer-bottom-links {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+}

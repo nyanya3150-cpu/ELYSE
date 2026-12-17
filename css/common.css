@@ -1,0 +1,16 @@
+
+/* =====================================
+   ELYSE COMMON STYLE
+===================================== */
+
+/* LOGO */
+
+.logo {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  color: #1d1d1b;
+  text-decoration: none;
+  line-height: 1;
+}
